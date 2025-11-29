@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Registration Form</h2>
+        <form id="registrationForm">
+            <input type="text" id="firstName" placeholder="First Name">
+            <div class="error" id="firstNameError"></div>
+
+            <input type="text" id="lastName" placeholder="Last Name">
+            <div class="error" id="lastNameError"></div>
+
+            <input type="date" id="birthDate">
+            <div class="error" id="birthDateError"></div>
+
+            <input type="email" id="email" placeholder="Email">
+            <div class="error" id="emailError"></div>
+
+            <input type="email" id="confirmEmail" placeholder="Confirm Email">
+            <div class="error" id="confirmEmailError"></div>
+
+            <input type="password" id="password" placeholder="Password">
+            <div class="error" id="passwordError"></div>
+
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+            <div class="error" id="confirmPasswordError"></div>
+
+            <input type="tel" id="mobile" placeholder="Mobile (10 digits)">
+            <div class="error" id="mobileError"></div>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
